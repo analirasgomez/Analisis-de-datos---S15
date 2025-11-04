@@ -3,7 +3,7 @@
 
 import time
 
-# ----------------- BOTTOM UP -----------------
+# ----------------- BOTTOM UP ----------------- supuestamente mejor para nums grandes
 
 def fibonacci_bottom_up(n):
     #Caso base
@@ -26,7 +26,7 @@ t1 = time.perf_counter()
 print(f"Por bottom up: {fibonacci_bottom_up(10)}     Tiempo: {(t1 - t0)*1000:.3f} ms")
 
 
-# ----------------- TOP DOWN -----------------
+# ----------------- TOP DOWN ----------------- supuestamente mejor para nums pequeños
 def fibonacci_top_down(n, memo={}):
     #Caso base
     if n <= 1:
